@@ -1,4 +1,4 @@
-FROM alpine:3.24.4 AS build
+FROM alpine:3.25.1 AS build
 
 ARG SQUID_VER=7.8
 
@@ -103,7 +103,7 @@ RUN sed -i '1s;^;include /etc/squid/conf.d/*.conf\n;' /etc/squid/squid.conf && \
 
 # --- --- --- --- --- --- --- --- ---
 
-FROM alpine:3.24.4
+FROM alpine:3.25.1
 	
 ENV SQUID_CONFIG_FILE=/etc/squid/squid.conf
 ENV TZ=Europe/Moscow
